@@ -2065,10 +2065,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@trpc/server@npm:^10.26.0":
-  version: 10.36.0
-  resolution: "@trpc/server@npm:10.36.0"
-  checksum: 0ced75a537986a35d8a69e5a3c7d0c8198a6042db210200536ddc1765f61302169861c39d4364507ef7845b62c88a2266cb93998b92aaeb8cead292af520546a
+"@trpc/server@npm:^10.45.3":
+  version: 10.45.3
+  resolution: "@trpc/server@npm:10.45.3"
+  checksum: 623dfd484821673bd47680f5553cea866326ae35aeb8320cde762b51cad21f9ef2dbec212d01006b5457277bbfe096bcc1232219e013a023ec8af7a73948f6b1
   languageName: node
   linkType: hard
 
@@ -5233,7 +5233,7 @@ __metadata:
     "@trpc/client": ^10.26.0
     "@trpc/next": ^10.26.0
     "@trpc/react-query": ^10.26.0
-    "@trpc/server": ^10.26.0
+    "@trpc/server": ^10.45.3
     "@types/eslint": ^8.37.0
     "@types/node": ^18.16.0
     "@types/prettier": ^2.7.2

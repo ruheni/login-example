@@ -36,7 +36,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@trpc/client", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
             ["@trpc/next", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
             ["@trpc/react-query", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
-            ["@trpc/server", "npm:10.36.0"],\
+            ["@trpc/server", "npm:10.45.3"],\
             ["@types/eslint", "npm:8.44.1"],\
             ["@types/node", "npm:18.17.1"],\
             ["@types/prettier", "npm:2.7.3"],\
@@ -3520,7 +3520,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/__virtual__/@trpc-client-virtual-735cf9ce46/0/cache/@trpc-client-npm-10.36.0-b6c7782f8b-161271d9d5.zip/node_modules/@trpc/client/",\
           "packageDependencies": [\
             ["@trpc/client", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
-            ["@trpc/server", "npm:10.36.0"],\
+            ["@trpc/server", "npm:10.45.3"],\
             ["@types/trpc__server", null]\
           ],\
           "packagePeers": [\
@@ -3545,7 +3545,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@tanstack/react-query", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:4.32.0"],\
             ["@trpc/client", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
             ["@trpc/react-query", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
-            ["@trpc/server", "npm:10.36.0"],\
+            ["@trpc/server", "npm:10.45.3"],\
             ["@types/next", null],\
             ["@types/react", "npm:18.2.17"],\
             ["@types/react-dom", "npm:18.2.7"],\
@@ -3591,7 +3591,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@trpc/react-query", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
             ["@tanstack/react-query", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:4.32.0"],\
             ["@trpc/client", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
-            ["@trpc/server", "npm:10.36.0"],\
+            ["@trpc/server", "npm:10.45.3"],\
             ["@types/react", "npm:18.2.17"],\
             ["@types/react-dom", "npm:18.2.7"],\
             ["@types/tanstack__react-query", null],\
@@ -3616,10 +3616,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["@trpc/server", [\
-        ["npm:10.36.0", {\
-          "packageLocation": "./.yarn/cache/@trpc-server-npm-10.36.0-d56657f371-0ced75a537.zip/node_modules/@trpc/server/",\
+        ["npm:10.45.3", {\
+          "packageLocation": "./.yarn/cache/@trpc-server-npm-10.45.3-426b0dccb7-623dfd4848.zip/node_modules/@trpc/server/",\
           "packageDependencies": [\
-            ["@trpc/server", "npm:10.36.0"]\
+            ["@trpc/server", "npm:10.45.3"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -7439,7 +7439,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@trpc/client", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
             ["@trpc/next", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
             ["@trpc/react-query", "virtual:da879f7ee71f505f4cd0e6a0bef15538c06475aaf5f39c31bd94ffe55bd123033ec478bce98678e85db4cc93309089be297280f52853d1a14499cbe1597302a9#npm:10.36.0"],\
-            ["@trpc/server", "npm:10.36.0"],\
+            ["@trpc/server", "npm:10.45.3"],\
             ["@types/eslint", "npm:8.44.1"],\
             ["@types/node", "npm:18.17.1"],\
             ["@types/prettier", "npm:2.7.3"],\
