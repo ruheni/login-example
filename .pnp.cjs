@@ -3359,7 +3359,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/svgr__core", null],\
             ["cosmiconfig", "npm:8.2.0"],\
             ["deepmerge", "npm:4.3.1"],\
-            ["svgo", "npm:3.0.2"]\
+            ["svgo", "npm:3.3.3"]\
           ],\
           "packagePeers": [\
             "@svgr/core",\
@@ -3620,15 +3620,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/@trpc-server-npm-10.36.0-d56657f371-0ced75a537.zip/node_modules/@trpc/server/",\
           "packageDependencies": [\
             ["@trpc/server", "npm:10.36.0"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@trysound/sax", [\
-        ["npm:0.2.0", {\
-          "packageLocation": "./.yarn/cache/@trysound-sax-npm-0.2.0-9f763d0295-11226c39b5.zip/node_modules/@trysound/sax/",\
-          "packageDependencies": [\
-            ["@trysound/sax", "npm:0.2.0"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -9135,6 +9126,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["sax", [\
+        ["npm:1.5.0", {\
+          "packageLocation": "./.yarn/cache/sax-npm-1.5.0-d40bca2226-e143cbeb6c.zip/node_modules/sax/",\
+          "packageDependencies": [\
+            ["sax", "npm:1.5.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["scheduler", [\
         ["npm:0.23.0", {\
           "packageLocation": "./.yarn/cache/scheduler-npm-0.23.0-a379a6bc3b-d79192eeaa.zip/node_modules/scheduler/",\
@@ -9545,16 +9545,17 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["svgo", [\
-        ["npm:3.0.2", {\
-          "packageLocation": "./.yarn/cache/svgo-npm-3.0.2-c4a041dc0f-381ba14aa7.zip/node_modules/svgo/",\
+        ["npm:3.3.3", {\
+          "packageLocation": "./.yarn/cache/svgo-npm-3.3.3-f4851edd74-ad9c27f19f.zip/node_modules/svgo/",\
           "packageDependencies": [\
-            ["svgo", "npm:3.0.2"],\
-            ["@trysound/sax", "npm:0.2.0"],\
+            ["svgo", "npm:3.3.3"],\
             ["commander", "npm:7.2.0"],\
             ["css-select", "npm:5.1.0"],\
             ["css-tree", "npm:2.3.1"],\
+            ["css-what", "npm:6.1.0"],\
             ["csso", "npm:5.0.5"],\
-            ["picocolors", "npm:1.0.0"]\
+            ["picocolors", "npm:1.0.0"],\
+            ["sax", "npm:1.5.0"]\
           ],\
           "linkType": "HARD"\
         }]\
